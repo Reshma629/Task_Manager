@@ -7,7 +7,10 @@ import "react-toastify/dist/ReactToastify.css";
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
+    <BrowserRouter  basename="/task-manager-project">>
     <App />
     <ToastContainer position="top-right" />
+    </BrowserRouter>
+    
   </React.StrictMode>,
 )
